@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ProjekUASPirantiBA244-240040017</string>
+
+    <!-- Main Activity -->
+    <string name="menu_utama">Menu Utama</string>
+    <string name="btn_halaman_a">Halaman A (Anggota Kelompok 6)</string>
+    <string name="btn_halaman_b">Halaman B (Sensor Cahaya)</string>
+    <string name="btn_halaman_c">Halaman C (Data Sensor)</string>
+
+    <!-- Group Activity (Halaman A) -->
+    <string name="judul_kelompok">Anggota Kelompok 6</string>
+    <string name="nim_anggota">NIM: 240040017</string>
+    <string name="nama_anggota">Nama: I Putu Moreno Raditya Adinatha</string>
+
+    <!-- Sensor Activity (Halaman B) -->
+    <string name="judul_sensor">Sensor Cahaya</string>
+    <string name="nilai_sensor_prefix">Nilai Sensor: </string>
+    <string name="btn_simpan">Simpan ke Database</string>
+    <string name="sensor_not_available">Sensor tidak tersedia di perangkat ini</string>
+    <string name="save_success">Data berhasil disimpan!</string>
+    <string name="save_failed">Gagal menyimpan data</string>
+
+    <!-- History Activity (Halaman C) -->
+    <string name="judul_riwayat">Riwayat Sensor</string>
+</resources>
